@@ -263,6 +263,14 @@ body {
 .emoji {
   font-style: normal;
 }
+
+.term-title .emoji {
+  display: block;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+}
+
 /* SYSTEM STATUS */
 
 .status {
